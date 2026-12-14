@@ -1,0 +1,9 @@
+# NAME: Meta_Addition
+# AUTHOR: romulus
+# DESCRIPTION: Meta / Muse 补充域名分流规则（传统 Meta 规则集容易漏掉的新域名）
+# USAGE: RULE-SET,https://raw.githubusercontent.com/romulusnow/Rules/main/surge/Meta_Addition.list,Meta
+
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
