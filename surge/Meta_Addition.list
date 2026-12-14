@@ -3,7 +3,20 @@
 # DESCRIPTION: Meta / Muse 补充域名分流规则（传统 Meta 规则集容易漏掉的新域名）
 # USAGE: RULE-SET,https://raw.githubusercontent.com/romulusnow/Rules/main/surge/Meta_Addition.list,Meta
 
+# Muse 核心域名
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
+
+# Muse 相关补充（共享 CDN/中继域名只写精确 DOMAIN，不拉整个后缀）
+DOMAIN,production.museai.com
+DOMAIN,hatch.ecto1.ai
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,meta.privacy-gateway.cloudflare.com
+
+# Meta 生态
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,vibes.ai
